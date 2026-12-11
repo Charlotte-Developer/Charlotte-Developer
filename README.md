@@ -31,7 +31,22 @@ Soy un desarrollador enfocado en el diseño y desarrollo de soluciones robustas,
 | **Bases de Datos**        | ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge\&logo=postgresql\&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-%23005C84.svg?style=for-the-badge\&logo=mysql\&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge\&logo=mongodb\&logoColor=white)                                                                                                                           |
 | **Diseño y Herramientas** | ![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge\&logo=figma\&logoColor=white) ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge\&logo=postman\&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05032.svg?style=for-the-badge\&logo=git\&logoColor=white)                                                                                                                                                |
 
+
+<p align="center">
+  <img src="https://media2.giphy.com/media/v1.Y2lkPTc5MGI3NjExZ3YyajU3cjNjM2pibnk2NjAzbDJ5ZHNxM2RvcGo5a2VmNmZ1ZmFwdCZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/coxQHKASG60HrHtvkt/giphy.gif"
+       height="110" alt="Python">
+
+  <img src="https://media3.giphy.com/media/v1.Y2lkPTc5MGI3NjExbTZodW1xaGxrc2NieW55ZHBqZnVmY25jM3JzYnNhZWdzcG4zdG9ybiZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/5krfq8pMdYhAV52xPg/giphy.gif"
+       height="110" alt="Artificial Intelligence">
+
+  <img src="https://media4.giphy.com/media/v1.Y2lkPTc5MGI3NjExZWNuYnB3dGF4Y2J4ZTZzYjFtd28wYXp3c3lvdTR6OHh6NGltazExZSZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/vISmwpBJUNYzukTnVx/giphy.gif"
+       height="110" alt="SQL">
+</p>
+
 ---
+
+
+
 
 ### 📋 Documentación y Calidad (QA)
 
