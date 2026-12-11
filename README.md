@@ -22,15 +22,48 @@ Soy un desarrollador enfocado en el diseño y desarrollo de soluciones robustas,
 
 ---
 
-### 🛠️ Stack Tecnológico
+<h3 align="center">🛠️ Stack Tecnológico</h3>
 
-| Categoría                 | Tecnologías                                                                                                                                                                                                                                                                                                                                                                                                                                                                 |
-| :------------------------ | :-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| **Lenguajes**             | ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge\&logo=python\&logoColor=ffdd54) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge\&logo=openjdk\&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23F7DF1E.svg?style=for-the-badge\&logo=javascript\&logoColor=black) ![Dart](https://img.shields.io/badge/dart-%230175C2.svg?style=for-the-badge\&logo=dart\&logoColor=white)                    |
-| **Frameworks / Web**      | ![Flutter](https://img.shields.io/badge/Flutter-%2302569B.svg?style=for-the-badge\&logo=Flutter\&logoColor=white) ![Django](https://img.shields.io/badge/django-%23092e20.svg?style=for-the-badge\&logo=django\&logoColor=white) ![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=for-the-badge\&logo=tailwind-css\&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge\&logo=html5\&logoColor=white) |
-| **Bases de Datos**        | ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge\&logo=postgresql\&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-%23005C84.svg?style=for-the-badge\&logo=mysql\&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge\&logo=mongodb\&logoColor=white)                                                                                                                           |
-| **Diseño y Herramientas** | ![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge\&logo=figma\&logoColor=white) ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge\&logo=postman\&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05032.svg?style=for-the-badge\&logo=git\&logoColor=white)                                                                                                                                                |
-
+<table align="center">
+  <tr>
+    <th align="center">Categoría</th>
+    <th align="center">Tecnologías</th>
+  </tr>
+  <tr>
+    <td align="center"><strong>Lenguajes</strong></td>
+    <td align="center">
+      <img src="https://img.shields.io/badge/python-3670A0?style=for-the-badge&amp;logo=python&amp;logoColor=ffdd54">
+      <img src="https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&amp;logo=openjdk&amp;logoColor=white">
+      <img src="https://img.shields.io/badge/javascript-%23F7DF1E.svg?style=for-the-badge&amp;logo=javascript&amp;logoColor=black">
+      <img src="https://img.shields.io/badge/dart-%230175C2.svg?style=for-the-badge&amp;logo=dart&amp;logoColor=white">
+    </td>
+  </tr>
+  <tr>
+    <td align="center"><strong>Frameworks / Web</strong></td>
+    <td align="center">
+      <img src="https://img.shields.io/badge/Flutter-%2302569B.svg?style=for-the-badge&amp;logo=Flutter&amp;logoColor=white">
+      <img src="https://img.shields.io/badge/django-%23092e20.svg?style=for-the-badge&amp;logo=django&amp;logoColor=white">
+      <img src="https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=for-the-badge&amp;logo=tailwind-css&amp;logoColor=white">
+      <img src="https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&amp;logo=html5&amp;logoColor=white">
+    </td>
+  </tr>
+  <tr>
+    <td align="center"><strong>Bases de Datos</strong></td>
+    <td align="center">
+      <img src="https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&amp;logo=postgresql&amp;logoColor=white">
+      <img src="https://img.shields.io/badge/mysql-%23005C84.svg?style=for-the-badge&amp;logo=mysql&amp;logoColor=white">
+      <img src="https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&amp;logo=mongodb&amp;logoColor=white">
+    </td>
+  </tr>
+  <tr>
+    <td align="center"><strong>Diseño y Herramientas</strong></td>
+    <td align="center">
+      <img src="https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge&amp;logo=figma&amp;logoColor=white">
+      <img src="https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&amp;logo=postman&amp;logoColor=white">
+      <img src="https://img.shields.io/badge/git-%23F05032.svg?style=for-the-badge&amp;logo=git&amp;logoColor=white">
+    </td>
+  </tr>
+</table>
 
 <p align="center"><img src="https://media2.giphy.com/media/v1.Y2lkPTc5MGI3NjExZ3YyajU3cjNjM2pibnk2NjAzbDJ5ZHNxM2RvcGo5a2VmNmZ1ZmFwdCZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/coxQHKASG60HrHtvkt/giphy.gif" height="110" alt="Python">&nbsp;&nbsp;<img src="https://media3.giphy.com/media/v1.Y2lkPTc5MGI3NjExbTZodW1xaGxrc2NieW55ZHBqZnVmY25jM3JzYnNhZWdzcG4zdG9ybiZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/5krfq8pMdYhAV52xPg/giphy.gif" height="110" alt="Artificial Intelligence">&nbsp;&nbsp;<img src="https://media4.giphy.com/media/v1.Y2lkPTc5MGI3NjExZWNuYnB3dGF4Y2J4ZTZzYjFtd28wYXp3c3lvdTR6OHh6NGltazExZSZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/vISmwpBJUNYzukTnVx/giphy.gif" height="110" alt="SQL"></p>
 
